@@ -175,7 +175,7 @@
             "ponte de sinal rj45 oneligth": 300,
             "cabo rj45 principal": 110,
             "cabo powercon pial": 90,
-            "cabo powercon pial 2.97": 89,
+            "cabo powercon pial 2.97": 90,
             "regua": 30,
             "cabo rj45 ponte azul": 100,
             "fibra hdmi": 10,
@@ -12563,8 +12563,9 @@
             "destino": "TYHJFXJY",
             "responsavel": "TOMAS",
             "data_retorno": "21/12/2026",
-            "status": "Pendente",
-            "data_emissao": "15/12/2026 12:42"
+            "status": "Finalizada",
+            "data_emissao": "15/12/2026 12:42",
+            "data_baixa": "15/12/2026 12:44"
         }
     ],
     "contador_os": 161,
